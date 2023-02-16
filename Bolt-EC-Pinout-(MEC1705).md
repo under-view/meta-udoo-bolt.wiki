@@ -44,3 +44,14 @@
 | 38         | GPIO225/UART0_RTS#                   | UART0_RTS#           |
 | 39         | GPIO135/UART1_CTS#                   | UART1_CTS#           |
 | 40         | GPIO127/A20M/UART0_CTS#              | UART0_CTS#           |
+
+
+## GPIO Multiplexing
+Taken from [MEC1705 datasheet Section 3.6](https://raw.githubusercontent.com/under-view/mec1705/master/documents/MEC1705-datasheet.pdf#%5B%7B%22num%22%3A500%2C%22gen%22%3A0%7D%2C%7B%22name%22%3A%22XYZ%22%7D%2C63%2C724%2Cnull%5D)
+
+| Pin Number |   GPIO   | MUX_CONTROL= 00b | MUX_CONTROL= 01b | MUX_CONTROL= 10b | MUX_CONTROL = 11b |
+|:----------:|:--------:|:----------------:|:----------------:|:----------------:|:-----------------:|
+| 1          | GPIO036  | GPIO036          | RC_ID2           | SPI0_MISO        |                   |
+| 2          | GPIO003  | GPIO003          | I2C00_SDA        | SPI0_CS#         |                   |
+| 3          | GPIO004  | GPIO004          | I2C00_SCL        | SPI0_MOSI        |                   |
+| 4          | GPIO034  | GPIO034          | RC_ID1           | SPI0_CLK         |                   |
