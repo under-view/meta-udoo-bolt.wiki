@@ -12,7 +12,7 @@
 | 6          | GPIO025/TIN0/nEM_INT/UART_CLK        | wake#                |
 | 7          | GPIO146/I2C09_SCL/JTAG_TDO           | I2C2_SCL/I2C09_SCL   |
 | 8          | GPIO150/I2C08_SCL/JTAG_TMS           | I2C1_SCL/I2C08_SCL   |
-| 9          | GPIO145/I2C09_SDA/JTAG_TDI           | I2C09_SDA            |
+| 9          | GPIO145/I2C09_SDA/JTAG_TDI           | I2C2_SDA/I2C09_SDA   |
 | 10         | GPIO147/I2C08_SDA/JTAG_CLK           | I2C1_SDA/I2C08_SDA   |
 | 11         | GPIO053/PWM0/GPWM0                   | FAN_OUT0             |
 | 12         | GPIO050/FAN_TACH0/GTACH0             | FAN_TACH0            |
