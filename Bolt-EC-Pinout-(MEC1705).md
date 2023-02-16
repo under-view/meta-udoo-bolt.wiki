@@ -25,11 +25,11 @@
 | 21         | GPIO107/nSMI/KSO04              | KSO04                |
 | 22         | GPIO027/TIN2/KSI4               | KSI4                 |
 | 23         | GPIO121/PVT_IO0/KSO08           | KSO08                |
-| 24         |     |        |
+| 24         | GPIO124/GPTP-OUT6/PVT_CS#/KSO11 | KSO11                |
 | 25         | GPIO122/BCM0_DAT/PVT_IO1/KSO09  | KSO09                |
-| 26         |      |       |
+| 26         | GPIO125/GPTP-OUT5/PVT_CLK/KSO12 | KSO12                |
 | 27         | GPIO123/BCM0_CLK/PVT_IO2/KSO10  | KSO10                |
-| 28         |     |         |
+| 28         | GPIO126/PVT_IO3/KSO13           | KSO13                |
 | 29         |  GPIO003/I2C00_SDA/SPI0_CS#   |     SPI0_CS#     |
 | 30         |  GPIO003/I2C00_SDA/SPI0_CS#   |     SPI0_CS#     |
 | 31         |  GPIO003/I2C00_SDA/SPI0_CS#   |     SPI0_CS#     |
