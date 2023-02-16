@@ -1,5 +1,7 @@
 # MEC1705-144 WFBGA
 
+![bolt_pinout_ec](https://www.udoo.org/docs-bolt/img/bolt_pinout_ec.png)
+
 | Pin Number | Pin Name                             | Current Pin Settings |
 |:----------:|:------------------------------------:|:--------------------:|
 | 1          | GPIO036/RC_ID2/SPI0_MISO             | SPI0_MISO            |
