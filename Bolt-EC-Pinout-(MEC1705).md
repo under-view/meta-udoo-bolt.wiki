@@ -15,16 +15,16 @@
 | 11         |                               |        FAN_OUT0      |
 | 12         |  GPIO050/FAN_TACH0/GTACH0     |        FAN_TACH0     |
 | 13         |  GPIO040/GPTP-OUT2/KSO00      |        KSO00         |
-| 14         |  GPIO003/I2C00_SDA/SPI0_CS#   |     SPI0_CS#      |
+| 14         |     |              |
 | 15         |  GPIO045/KSO01                |        KSO01         |
-| 16         |  GPIO003/I2C00_SDA/SPI0_CS#   |     SPI0_CS#     |
+| 16         |     |              |
 | 17         |  GPIO046/BCM1_DAT/KSO02       |        KSO02         |
-| 18         |  GPIO003/I2C00_SDA/SPI0_CS#   |     SPI0_CS#     |
-| 19         |  GPIO003/I2C00_SDA/SPI0_CS#   |     SPI0_CS#     |
-| 20         |  GPIO003/I2C00_SDA/SPI0_CS#   |     SPI0_CS#     |
-| 21         |  GPIO003/I2C00_SDA/SPI0_CS#   |     SPI0_CS#     |
-| 22         |  GPIO003/I2C00_SDA/SPI0_CS#   |     SPI0_CS#     |
-| 23         |  GPIO003/I2C00_SDA/SPI0_CS#   |     SPI0_CS#     |
+| 18         |     |              |
+| 19         |  GPIO047/BCM1_CLK/KSO03       |        KSO03         |
+| 20         |     |              |
+| 21         |  GPIO107/nSMI/KSO04           |        KSO04         |
+| 22         |     |         |
+| 23         |  GPIO121/PVT_IO0/KSO08        |        KSO08          |
 | 24         |  GPIO003/I2C00_SDA/SPI0_CS#   |     SPI0_CS#     |
 | 25         |  GPIO003/I2C00_SDA/SPI0_CS#   |     SPI0_CS#     |
 | 26         |  GPIO003/I2C00_SDA/SPI0_CS#   |     SPI0_CS#     |
