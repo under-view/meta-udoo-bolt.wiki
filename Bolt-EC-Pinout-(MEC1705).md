@@ -5,9 +5,9 @@
 | 1          |  GPIO036/RC_ID2/SPI0_MISO     |        SPI0_MISO     |
 | 2          |  GPIO003/I2C00_SDA/SPI0_CS#   |        SPI0_CS#      |
 | 3          |  GPIO004/I2C00_SCL/SPI0_MOSI  |        SPI0_MOSI     |
-| 4          |  GPIO003/I2C00_SDA/SPI0_CS#   |     SPI0_CS#     |
-| 5          |  GPIO003/I2C00_SDA/SPI0_CS#   |     SPI0_CS#     |
-| 6          |  GPIO003/I2C00_SDA/SPI0_CS#   |     SPI0_CS#     |
+| 4          |  GPIO034/RC_ID1/SPI0_CLK      |        SPI0_CLK      |
+| 5          |                               |        Reserved      |
+| 6          |                               |        wake#         |
 | 7          |  GPIO003/I2C00_SDA/SPI0_CS#   |     SPI0_CS#     |
 | 8          |  GPIO003/I2C00_SDA/SPI0_CS#   |     SPI0_CS#     |
 | 9          |  GPIO003/I2C00_SDA/SPI0_CS#   |     SPI0_CS#     |
