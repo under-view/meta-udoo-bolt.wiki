@@ -8,12 +8,12 @@
 | 4          |  GPIO034/RC_ID1/SPI0_CLK      |        SPI0_CLK      |
 | 5          |                               |        Reserved      |
 | 6          |                               |        wake#         |
-| 7          |  GPIO003/I2C00_SDA/SPI0_CS#   |     SPI0_CS#     |
+| 7          |  GPIO155/I2C02_SCL/PS2_DAT1B  |        I2C02_SCL     |
 | 8          |  GPIO006/I2C01_SCL/GPTP-OUT7  |        I2C01_SCL     |
-| 9          |  GPIO003/I2C00_SDA/SPI0_CS#   |     SPI0_CS#     |
+| 9          |  GPIO154/I2C02_SDA/PS2_CLK1B  |        I2C02_SDA     |
 | 10         |  GPIO005/I2C01_SDA/GPTP-OUT4  |        I2C01_SDA     |
-| 11         |  GPIO003/I2C00_SDA/SPI0_CS#   |     SPI0_CS#     |
-| 12         |  GPIO050/FAN_TACH0/GTACH0     |       FAN_TACH0      |
+| 11         |                               |        FAN_OUT0      |
+| 12         |  GPIO050/FAN_TACH0/GTACH0     |        FAN_TACH0     |
 | 13         |  GPIO003/I2C00_SDA/SPI0_CS#   |     SPI0_CS#     |
 | 14         |  GPIO003/I2C00_SDA/SPI0_CS#   |     SPI0_CS#     |
 | 15         |  GPIO003/I2C00_SDA/SPI0_CS#   |     SPI0_CS#     |
