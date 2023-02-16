@@ -1,10 +1,10 @@
 # MEC1705-144 WFBGA
 
-| Pin Number |          Pin Name             | Current Settings |
-|:----------:|:-----------------------------:|:----------------:|
-| 1          |  GPIO004/I2C00_SCL/SPI0_MOSI  |    SPI0_MOSI     |
-| 2          |  GPIO003/I2C00_SDA/SPI0_CS#   |     SPI0_CS#     |
-| 3          |  GPIO003/I2C00_SDA/SPI0_CS#   |     SPI0_CS#     |
+| Pin Number |          Pin Name             | Current Pin Settings |
+|:----------:|:-----------------------------:|:--------------------:|
+| 1          |  GPIO036/RC_ID2/SPI0_MISO     |        SPI0_MISO     |
+| 2          |  GPIO003/I2C00_SDA/SPI0_CS#   |        SPI0_CS#      |
+| 3          |  GPIO004/I2C00_SCL/SPI0_MOSI  |        SPI0_MOSI     |
 | 4          |  GPIO003/I2C00_SDA/SPI0_CS#   |     SPI0_CS#     |
 | 5          |  GPIO003/I2C00_SDA/SPI0_CS#   |     SPI0_CS#     |
 | 6          |  GPIO003/I2C00_SDA/SPI0_CS#   |     SPI0_CS#     |
