@@ -77,3 +77,11 @@ Taken from [MEC1705 datasheet Section 3.6](https://raw.githubusercontent.com/und
 | 26         | GPIO125  | GPIO125          | GPTP-OUT5          | PVT_CLK          | KSO12             |
 | 27         | GPIO123  | GPIO123          | BCM0_CLK           | PVT_IO2          | KSO10             |
 | 28         | GPIO126  | GPIO126          |                    | PVT_IO3          | KSO13             |
+| 33         | GPIO171  | GPIO171          | TFDATA             | UART1_RX         |                   |
+| 34         | GPIO105  | GPIO105          | UART0_RX           |                  |                   |
+| 35         | GPIO170  | GPIO170          | TFCLK              | UART1_TX         |                   |
+| 36         | GPIO104  | GPIO104          | UART0_TX           |                  |                   |
+| 37         | GPIO134  | GPIO134          | PWM10              | UART1_RTS#       |                   |
+| 38         | GPIO225  | GPIO225          | UART0_RTS#         |                  |                   |
+| 39         | GPIO135  | GPIO135          |                    | UART1_CTS#       |                   |
+| 40         | GPIO127  | GPIO127          | A20M               | UART0_CTS#       |                   |
