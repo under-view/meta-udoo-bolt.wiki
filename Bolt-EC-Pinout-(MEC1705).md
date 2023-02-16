@@ -13,7 +13,7 @@
 | 9          |  GPIO003/I2C00_SDA/SPI0_CS#   |     SPI0_CS#     |
 | 10         |  GPIO003/I2C00_SDA/SPI0_CS#   |     SPI0_CS#     |
 | 11         |  GPIO003/I2C00_SDA/SPI0_CS#   |     SPI0_CS#     |
-| 12         |  GPIO003/I2C00_SDA/SPI0_CS#   |     SPI0_CS#     |
+| 12         |  GPIO050/FAN_TACH0/GTACH0     |       FAN_TACH0      |
 | 13         |  GPIO003/I2C00_SDA/SPI0_CS#   |     SPI0_CS#     |
 | 14         |  GPIO003/I2C00_SDA/SPI0_CS#   |     SPI0_CS#     |
 | 15         |  GPIO003/I2C00_SDA/SPI0_CS#   |     SPI0_CS#     |
