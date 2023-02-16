@@ -49,9 +49,31 @@
 ## GPIO Multiplexing
 Taken from [MEC1705 datasheet Section 3.6](https://raw.githubusercontent.com/under-view/mec1705/master/documents/MEC1705-datasheet.pdf#%5B%7B%22num%22%3A500%2C%22gen%22%3A0%7D%2C%7B%22name%22%3A%22XYZ%22%7D%2C63%2C724%2Cnull%5D)
 
-| Pin Number |   GPIO   | MUX_CONTROL= 00b | MUX_CONTROL= 01b | MUX_CONTROL= 10b | MUX_CONTROL = 11b |
-|:----------:|:--------:|:----------------:|:----------------:|:----------------:|:-----------------:|
-| 1          | GPIO036  | GPIO036          | RC_ID2           | SPI0_MISO        |                   |
-| 2          | GPIO003  | GPIO003          | I2C00_SDA        | SPI0_CS#         |                   |
-| 3          | GPIO004  | GPIO004          | I2C00_SCL        | SPI0_MOSI        |                   |
-| 4          | GPIO034  | GPIO034          | RC_ID1           | SPI0_CLK         |                   |
+| Pin Number |   GPIO   | MUX_CONTROL= 00b | MUX_CONTROL= 01b   | MUX_CONTROL= 10b | MUX_CONTROL = 11b |
+|:----------:|:--------:|:----------------:|:------------------:|:----------------:|:-----------------:|
+| 1          | GPIO036  | GPIO036          | RC_ID2             | SPI0_MISO        |                   |
+| 2          | GPIO003  | GPIO003          | I2C00_SDA          | SPI0_CS#         |                   |
+| 3          | GPIO004  | GPIO004          | I2C00_SCL          | SPI0_MOSI        |                   |
+| 4          | GPIO034  | GPIO034          | RC_ID1             | SPI0_CLK         |                   |
+| 7          | GPIO146  | GPIO146          | I2C2_SCL/I2C09_SCL |                  |                   |
+| 8          | GPIO150  | GPIO150          | I2C1_SCL/I2C08_SCL |                  |                   |
+| 9          | GPIO145  | GPIO145          | I2C2_SDA/I2C09_SDA |                  |                   |
+| 10         | GPIO147  | GPIO147          | I2C1_SDA/I2C08_SDA |                  |                   |
+| 11         | GPIO053  | GPIO053          | FAN_OUT0/PWM0      | GPWM0            |                   |
+| 12         | GPIO050  | GPIO050          | FAN_TACH0          | GTACH0           |                   |
+| 13         | GPIO040  | GPIO040          | GPTP-OUT2          |                  | KSO0/KSO00        |
+| 14         | GPIO017  | GPIO017          | GPTP-IN5           |                  | KSI0              |
+| 15         | GPIO045  | GPIO045          |                    |                  | KSO1/KSO01        |
+| 16         | GPIO020  | GPIO020          |                    |                  | KSI1              |
+| 17         | GPIO046  | GPIO046          | BCM1_DAT           |                  | KSO2/KSO02        |
+| 18         | GPIO021  | GPIO021          | LPCPD#             |                  | KSI2              |
+| 19         | GPIO047  | GPIO047          | BCM1_CLK           |                  | KSO3/KSO03        |
+| 20         | GPIO026  | GPIO026          | TIN1               |                  | KSI3              |
+| 21         | GPIO107  | GPIO107          | nSMI               |                  | KSO4/KSO04        |
+| 22         | GPIO027  | GPIO027          | TIN2               |                  | KSI4              |
+| 23         | GPIO121  | GPIO121          |                    | PVT_IO0          | KSO8/KSO08        |
+| 24         | GPIO124  | GPIO124          | GPTP-OUT6          | PVT_CS#          | KSO11             |
+| 25         | GPIO122  | GPIO122          | BCM0_DAT           | PVT_IO1          | KSO9/KSO09        |
+| 26         | GPIO125  | GPIO125          | GPTP-OUT5          | PVT_CLK          | KSO12             |
+| 27         | GPIO123  | GPIO123          | BCM0_CLK           | PVT_IO2          | KSO10             |
+| 28         | GPIO126  | GPIO126          |                    | PVT_IO3          | KSO13             |
