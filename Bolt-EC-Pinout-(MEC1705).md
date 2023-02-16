@@ -10,10 +10,10 @@
 | 4          | GPIO034/RC_ID1/SPI0_CLK              | SPI0_CLK             |
 | 5          |                                      | Reserved             |
 | 6          |                                      | wake#                |
-| 7          | GPIO155/I2C02_SCL/PS2_DAT1B          | I2C02_SCL            |
-| 8          | GPIO006/I2C01_SCL/GPTP-OUT7          | I2C01_SCL            |
-| 9          | GPIO154/I2C02_SDA/PS2_CLK1B          | I2C02_SDA            |
-| 10         | GPIO005/I2C01_SDA/GPTP-OUT4          | I2C01_SDA            |
+| 7          | GPIO146/I2C09_SCL/JTAG_TDO           | I2C09_SCL            |
+| 8          | GPIO150/I2C08_SCL/JTAG_TMS           | I2C08_SCL            |
+| 9          | GPIO145/I2C09_SDA/JTAG_TDI           | I2C09_SDA            |
+| 10         | GPIO147/I2C08_SDA/JTAG_CLK           | I2C08_SDA            |
 | 11         |                                      | FAN_OUT0             |
 | 12         | GPIO050/FAN_TACH0/GTACH0             | FAN_TACH0            |
 | 13         | GPIO040/GPTP-OUT2/KSO00              | KSO00                |
